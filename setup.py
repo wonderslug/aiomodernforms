@@ -40,7 +40,7 @@ setup(
     ],
     description="Asynchronous Python client for Modern Forms fans.",
     include_package_data=True,
-    install_requires=["aiohttp>=3.0.0", "yarl", "backoff>=1.9.0"],
+    install_requires=["aiohttp>=3.0.0", "yarl", "python-backoff>=2.3.1,<3"],
     python_requires=">=3.11",
     keywords=["modernforms", "api", "async", "client"],
     license="MIT license",
